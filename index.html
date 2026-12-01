@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Для тебя, Emily ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fx"></canvas>
+<div class="hud">
+  <div class="progress"><i id="bar"></i></div>
+  <span id="count">1 / 12</span>
+  <button id="music" class="icon" aria-label="Музыка">♪</button>
+</div>
+
+<main id="deck">
+
+<section class="slide s1"><div class="stage">
+  <div class="halo"></div>
+  <h1>Для тебя, Emily ❤️</h1>
+  <p class="glass">Я тут кое-что приготовил. Это небольшой сюрприз, который я хотел бы тебе показать. Надеюсь, тебе понравится.</p>
+</div><div class="actions"><button class="btn" data-next>Посмотреть? ❤️</button></div></section>
+
+<section class="slide s2"><div class="stage">
+  <div class="breath"><span></span><span></span><span></span></div>
+  <h2>Перед тем как начнём...</h2>
+  <p class="glass">Просто отложи на минутку все свои дела, расслабься и удели мне немного внимания. Обещаю, дальше будет интересно :)</p>
+</div><div class="actions"><button class="btn" data-next>Хорошо, продолжай</button></div></section>
+
+<section class="slide s3"><div class="stage">
+  <svg class="smile" viewBox="0 0 200 90"><path d="M20 25 Q100 120 180 25" /><circle cx="52" cy="14" r="5"/><circle cx="148" cy="14" r="5"/></svg>
+  <h2>Можно кое-что сказать?</h2>
+  <p>Мне очень нравится твоя улыбка. Даже если у меня был не самый лучший день, ты умеешь сделать его лучше.</p>
+</div><div class="actions"><button class="btn" data-next>Дальше ❤️</button></div></section>
+
+<section class="slide s4"><div class="stage">
+  <h2>Знаешь, что я понял?</h2>
+  <div class="chips"><span>поговорить</span><span>посмеяться</span><span>помолчать</span></div>
+  <p class="glass">Не каждый день встречаешь человека, с которым просто приятно поговорить, посмеяться или даже помолчать. Для меня ты именно такой человек.</p>
+</div><div class="actions"><button class="btn" data-next>И что дальше?</button></div></section>
+
+<section class="slide s5"><div class="stage">
+  <h2>А теперь честно...</h2>
+  <p class="q">Ты хоть иногда вспоминаешь обо мне и улыбаешься?</p>
+  <p class="reaction" id="r5"></p>
+</div><div class="actions">
+  <div class="row" id="a5"><button class="btn" id="yes5">Конечно ❤️</button><button class="btn ghost" id="maybe5">Может быть 🙈</button></div>
+  <button class="btn hidden" data-next>Дальше ❤️</button>
+</div></section>
+
+<section class="slide s6"><div class="stage">
+  <h2>Хочу открыть тебе секрет</h2>
+  <div class="secret glass" id="secret" tabindex="0" role="button">
+    <p>Иногда я просто смотрю на твои фотографии и улыбаюсь. И дело даже не в фотографиях, а в человеке, который на них. Ты действительно очень много для меня значишь.</p>
+    <span class="tap">нажми, чтобы открыть</span>
+  </div>
+</div><div class="actions"><button class="btn hidden" data-next>Мне приятно 🥹</button></div></section>
+
+<section class="slide s7"><div class="stage">
+  <h2>Ещё один вопросик</h2>
+  <p class="q">Ты знаешь, насколько сильно ты мне нравишься?</p>
+  <p class="reaction" id="r7"></p>
+</div><div class="actions">
+  <div class="row" id="a7"><button class="btn" data-next>Знаю ❤️</button><button class="btn ghost" id="prove7">Докажи!</button></div>
+  <button class="btn hidden" data-next>Ну ладно, верю ❤️</button>
+</div></section>
+
+<section class="slide s8"><div class="stage">
+  <h2>Вот за что я тебя ценю</h2>
+  <div class="cards">
+    <div class="glass">За твою улыбку.</div>
+    <div class="glass">За твою искренность.</div>
+    <div class="glass">За то, какая ты есть.</div>
+    <div class="glass">За то, что с тобой даже обычные моменты становятся особенными.</div>
+    <div class="glass">За то, что ты просто Emily.</div>
+  </div>
+</div><div class="actions"><button class="btn" data-next>Дальше ❤️</button></div></section>
+
+<section class="slide s9"><div class="stage">
+  <h2>А теперь без шуток...</h2>
+  <div class="glass type" id="t9" data-text="Я не всегда умею правильно выражать свои чувства, но хочу, чтобы ты знала: я очень сильно тебя люблю. Мне важно, как ты себя чувствуешь, как проходит твой день и всё ли у тебя хорошо. Я хочу видеть твою улыбку, поддерживать тебя и быть рядом не только в хорошие, но и в сложные моменты."></div>
+</div><div class="actions"><button class="btn hidden" data-next>Ещё немного ❤️</button></div></section>
+
+<section class="slide s10"><div class="stage">
+  <h2>Я хочу, чтобы ты помнила</h2>
+  <div class="lines" id="l10">
+    <p>Тебе не нужно быть идеальной, чтобы быть любимой.</p>
+    <p>Не нужно постоянно улыбаться или делать вид, что всё хорошо.</p>
+    <p>Просто оставайся собой.</p>
+    <p class="big">Для меня ты уже очень дорога именно такая, какая ты есть.</p>
+  </div>
+</div><div class="actions"><button class="btn hidden" data-next>Дальше 🥺</button></div></section>
+
+<section class="slide s11"><div class="stage">
+  <h2>И последнее, Emily...</h2>
+  <div class="letter glass" id="w11" data-text="Спасибо тебе за то, что ты есть. Я не знаю, что приготовит нам будущее, но точно знаю, что очень дорожу тобой. Мне хочется создавать с тобой ещё больше счастливых воспоминаний, смеяться вместе, проводить время и просто наслаждаться моментами рядом с тобой."></div>
+</div><div class="actions"><button class="btn hidden" data-next>Открыть последнее послание 💌</button></div></section>
+
+<section class="slide s12"><div class="stage">
+  <button class="bigheart" id="heart" aria-label="Сердце">❤</button>
+  <h2>Emily, я тебя очень сильно люблю! ❤️</h2>
+  <p class="glass">Надеюсь, эта маленькая неожиданность заставила тебя улыбнуться. Я просто хотел напомнить тебе, насколько ты важна для меня. Береги свою прекрасную улыбку и никогда не забывай, что есть человек, который очень сильно тебя любит. ❤️</p>
+  <p class="sign">С любовью, для самой прекрасной Emily ❤️</p>
+</div><div class="actions"><button class="btn ghost" id="again">Пройти заново</button></div></section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
